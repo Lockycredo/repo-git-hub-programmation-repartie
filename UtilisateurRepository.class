@@ -1,0 +1,24 @@
+package com.example.authentification_service.controller;
+
+import com.example.authentification_service.model.Utilisateur;
+import com.example.authentification_service.service.UtilisateurService;
+import lombok.RequiredArgsConstructor;
+import org.springframework.web.bind.annotation.*;
+
+@RestController
+@RequestMapping("/api/utilisateurs")
+@RequiredArgsConstructor
+public class UtilisateurControleur {
+
+    private final UtilisateurService service;
+
+    @PostMapping
+    public Utilisateur creer(@RequestBody Utilisateur u) {
+        return service.creer(u);
+    }
+
+    @GetMapping("/existe/{id}")
+    public boolean existe(@PathVariable String id) {
+        return service.existe(id);
+    }
+}

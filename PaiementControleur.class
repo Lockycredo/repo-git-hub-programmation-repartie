@@ -1,0 +1,5 @@
+com\example\authentification_service\controller\UtilisateurControleur.class
+com\example\authentification_service\repository\UtilisateurRepository.class
+com\example\authentification_service\model\Utilisateur.class
+com\example\authentification_service\service\UtilisateurService.class
+com\example\authentification_service\AuthentificationServiceApplication.class
